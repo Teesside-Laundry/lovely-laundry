@@ -1,3 +1,7 @@
+// Web fonts are linked with media="print" so they never block first paint;
+// switch them on now (a <noscript> copy covers visitors without JavaScript).
+document.querySelectorAll('link[data-async-css]').forEach((l) => { l.media = 'all'; });
+
 // Mobile nav toggle
 const toggle = document.querySelector('.nav-toggle');
 const links = document.querySelector('.nav-links');

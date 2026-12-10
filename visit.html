@@ -25,13 +25,14 @@
   <meta name="twitter:image" content="https://lovely-laundry.co.uk/assets/img/og-image.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" media="print" data-async-css>
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"></noscript>
+  <link rel="stylesheet" href="assets/styles.css?v=4">
   <style>
     .visit-grid { display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(2rem,5vw,3.5rem); align-items:center; }
     .visit-grid h1 { font-size:clamp(2.4rem,6vw,4rem); }
     .hours-block { margin-top:2rem; }
-    .hours-block h3 { font-size:1.2rem; }
+    .hours-block h2 { font-size:1.2rem; }
     .hours-block .row { display:flex; justify-content:space-between; max-width:300px; padding:.5rem 0; border-bottom:1px dashed var(--line); }
     .hours-block .row span:last-child { font-family:var(--font-display); font-weight:500; }
     .map-wrap { border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md); line-height:0; }
@@ -42,42 +43,19 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "DryCleaningOrLaundry",
-    "name": "Lovely Laundry",
-    "image": "https://lovely-laundry.co.uk/assets/img/og-image.jpg",
-    "url": "https://lovely-laundry.co.uk/",
-    "telephone": "+447875665173",
-    "email": "info@lovely-laundry.co.uk",
-    "priceRange": "££",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "2 Douglas Close, Preston Farm Industrial Estate",
-      "addressLocality": "Stockton-on-Tees",
-      "postalCode": "TS18 3SB",
-      "addressCountry": "GB"
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
-        "opens": "08:30",
-        "closes": "17:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Saturday",
-        "opens": "09:00",
-        "closes": "13:00"
-      }
-    ],
-    "sameAs": [
-      "https://www.facebook.com/LovelyLaundryStockton/",
-      "https://www.instagram.com/lovelylaundryltd/"
-    ]
+    "@type": "WebPage",
+    "@id": "https://lovely-laundry.co.uk/visit.html#webpage",
+    "url": "https://lovely-laundry.co.uk/visit.html",
+    "name": "Visit Us — Lovely Laundry, Stockton-on-Tees",
+    "inLanguage": "en-GB",
+    "dateModified": "2026-12-10",
+    "isPartOf": { "@type": "WebSite", "@id": "https://lovely-laundry.co.uk/#website", "name": "Lovely Laundry", "url": "https://lovely-laundry.co.uk/" },
+    "about": { "@id": "https://lovely-laundry.co.uk/#business" }
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="topbar">
     <div class="wrap">
@@ -90,7 +68,7 @@
 
   <header class="site-header">
     <nav class="nav wrap" aria-label="Primary">
-      <a class="logo" href="index.html"><img src="assets/img/logo.webp" alt="Lovely Laundry"></a>
+      <a class="logo" href="index.html"><img src="assets/img/logo.webp" alt="Lovely Laundry" width="163" height="160" fetchpriority="high"></a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
       <ul class="nav-links" id="primary-nav">
         <li><a href="index.html">Home</a></li>
@@ -103,6 +81,8 @@
     </nav>
   </header>
 
+  <main id="main">
+
   <section>
     <div class="wrap visit-grid">
       <div>
@@ -111,7 +91,7 @@
         <p style="color:var(--ink-soft); font-size:1.1rem; max-width:38ch;">2 Douglas Close, Preston Farm Industrial Estate, Stockton-on-Tees TS18 3SB. Easy to park, drop in and collect.</p>
 
         <div class="hours-block">
-          <h3>Attended hours</h3>
+          <h2>Attended hours</h2>
           <div class="row"><span>Monday – Thursday</span><span>8:30am – 5:00pm</span></div>
           <div class="row"><span>Saturday</span><span>9:00am – 1:00pm</span></div>
           <div class="row"><span>Friday &amp; Sunday</span><span>Closed</span></div>
@@ -124,10 +104,39 @@
       </div>
       <div class="visit-media">
         <div class="map-wrap">
-          <iframe title="Lovely Laundry location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          <iframe title="Lovely Laundry location map" width="600" height="460" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
             src="https://maps.google.com/maps?q=2%20Douglas%20Close%20Preston%20Farm%20Industrial%20Estate%20Stockton-on-Tees%20TS18%203SB&t=m&z=15&output=embed"></iframe>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Good to know -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Good to know</span>
+        <h2>Before you drop off</h2>
+        <p>Our store is on Preston Farm Industrial Estate in Stockton-on-Tees. A few tips so your visit is quick and your clothes come back just right.</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V8h4a3 3 0 0 1 0 6H9"/></svg></div>
+          <h3>Free parking on site</h3>
+          <p>Park right outside, bring your bags in and we'll take it from there. No circling the block with a basket of washing.</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg></div>
+          <h3>Point out any stains</h3>
+          <p>Let us know about stains, delicate fabrics or care labels you're unsure about when you hand things over. The more we know, the better the result.</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Need it back quickly?</h3>
+          <p>Ask about our express service when you drop off. Every item has a set price on our <a class="text-link" href="pricing.html">price list</a>, so you'll know the cost up front.</p>
+        </div>
+      </div>
+      <p style="text-align:center; margin-top:2rem; color:var(--ink-soft);">Want to know who'll be looking after your clothes? <a class="text-link" href="about.html">Read more about us</a>. Got a question first? <a class="text-link" href="contact.html">Get in touch</a>.</p>
     </div>
   </section>
 
@@ -141,16 +150,19 @@
     </div>
   </section>
 
+  </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/logo.webp" alt="Lovely Laundry">
+        <img src="assets/img/logo.webp" alt="Lovely Laundry" width="163" height="160" loading="lazy" decoding="async">
         <p>Responsible laundry and dry cleaning in Stockton-on-Tees. Now offering doorstep collection &amp; delivery, powered by The Ironing Man.</p>
       </div>
       <div>
-        <h4>Site navigation</h4>
+        <h2>Site navigation</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="commercial.html">Commercial</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -158,7 +170,7 @@
         </ul>
       </div>
       <div>
-        <h4>Book &amp; connect</h4>
+        <h2>Book &amp; connect</h2>
         <ul>
           <li><a href="https://ironing-man.co.uk/book" target="_blank" rel="noopener">Book a Pickup →</a></li>
           <li><a href="https://ironing-man.co.uk/" target="_blank" rel="noopener">The Ironing Man</a></li>
@@ -169,10 +181,10 @@
     </div>
     <div class="wrap footer-bottom">
       <span>© 2026 Lovely Laundry, Stockton-on-Tees. Part of the same group as The Ironing Man.</span>
-      <span>2 Douglas Close, Preston Farm Ind Est, TS18 3SB</span>
+      <span>2 Douglas Close, Preston Farm Ind Est, TS18 3SB · <a href="privacy.html">Privacy policy</a></span>
     </div>
   </footer>
 
-  <script src="assets/main.js?v=3"></script>
+  <script src="assets/main.js?v=4"></script>
 </body>
 </html>

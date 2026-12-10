@@ -12,10 +12,12 @@
   <meta name="theme-color" content="#9c1d8f">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=3">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" media="print" data-async-css>
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"></noscript>
+  <link rel="stylesheet" href="assets/styles.css?v=4">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="topbar">
     <div class="wrap">
@@ -28,7 +30,7 @@
 
   <header class="site-header">
     <nav class="nav wrap" aria-label="Primary">
-      <a class="logo" href="index.html"><img src="assets/img/logo.webp" alt="Lovely Laundry"></a>
+      <a class="logo" href="index.html"><img src="assets/img/logo.webp" alt="Lovely Laundry" width="163" height="160" fetchpriority="high"></a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
       <ul class="nav-links" id="primary-nav">
         <li><a href="index.html">Home</a></li>
@@ -40,6 +42,8 @@
       </ul>
     </nav>
   </header>
+
+  <main id="main">
 
   <div class="page-hero">
     <div class="wrap">
@@ -53,16 +57,19 @@
     </div>
   </div>
 
+  </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/logo.webp" alt="Lovely Laundry">
+        <img src="assets/img/logo.webp" alt="Lovely Laundry" width="163" height="160" loading="lazy" decoding="async">
         <p>Responsible laundry and dry cleaning in Stockton-on-Tees. Now offering doorstep collection &amp; delivery, powered by The Ironing Man.</p>
       </div>
       <div>
-        <h4>Site navigation</h4>
+        <h2>Site navigation</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="commercial.html">Commercial</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -70,7 +77,7 @@
         </ul>
       </div>
       <div>
-        <h4>Book &amp; connect</h4>
+        <h2>Book &amp; connect</h2>
         <ul>
           <li><a href="https://ironing-man.co.uk/book" target="_blank" rel="noopener">Book a Pickup →</a></li>
           <li><a href="https://ironing-man.co.uk/" target="_blank" rel="noopener">The Ironing Man</a></li>
@@ -81,10 +88,10 @@
     </div>
     <div class="wrap footer-bottom">
       <span>© 2026 Lovely Laundry, Stockton-on-Tees. Part of the same group as The Ironing Man.</span>
-      <span>2 Douglas Close, Preston Farm Ind Est, TS18 3SB</span>
+      <span>2 Douglas Close, Preston Farm Ind Est, TS18 3SB · <a href="privacy.html">Privacy policy</a></span>
     </div>
   </footer>
 
-  <script src="assets/main.js?v=3"></script>
+  <script src="assets/main.js?v=4"></script>
 </body>
 </html>
